@@ -1,0 +1,62 @@
+body {
+    background-color: black;
+}
+#wrap {
+    background-image: url(../imgs/main_2.jpg);
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    padding-top: 100px;
+    width: 440px; height: 956px;
+    margin: 0 auto;
+    text-align: center;
+}
+#wrap p {
+    font-size: 1.50rem;
+}
+#wrap h1 {
+    font-family: 'MaruBuri_B', serif;
+    padding-top: 10px;
+    font-size: 1.25rem;
+}
+#wrap h1 em {
+    font-weight: 800;
+}
+#wrap #contents {
+    padding: 40px 0 88px;
+}
+#wrap #contents .b_day {
+    font-weight: 500;
+    font-size: 1.0rem;
+    padding-bottom: 18px;
+    font-style: italic;
+}
+#wrap #contents .result {
+    font-size: 1.38rem;
+    line-height: 150%; /* 행간 150% */
+}
+#wrap #contents .result em {
+    font-weight: 600;
+}
+#wrap #s_btn,
+#wrap .back_link {
+    display: block;
+}
+#wrap #s_btn {
+    margin: 0 auto;
+    width: 240px; line-height: 40px;
+    background-color: black;
+    border-radius: 20px;
+    color: #fff;
+}
+#wrap #s_btn:hover {background-color: tomato;}
+#wrap .back_link:hover {
+    color: tomato;
+}
+#wrap .back_link {
+    margin: 0 auto;
+    width: 100px; height: 18px;
+    font-size: 0.75rem;
+    padding-top: 10px;
+    text-decoration: underline;
+}

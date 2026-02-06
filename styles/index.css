@@ -17,8 +17,9 @@ body {background-color: black;}
 }
 #wrap #title h1 {
         font-size: 1.25rem;
+        font-family: 'MaruBuri_B', serif;
     }
-    #wrap #title h1 span {font-weight: 600;}
+    #wrap #title h1 span {font-weight: 800;}
 #wrap #bday_frm {
     margin: 42px;}
 #wrap #bday_frm > * {
