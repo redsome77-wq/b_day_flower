@@ -9,6 +9,7 @@
     <link rel="shortcut icon" href="imgs/con_flo.png"./" type="image/x-icon">
     <link rel="stylesheet" href="./styles/reset.css">
     <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/index.js" defer></script>
 </head>
 <body>
     <div id="wrap">
@@ -20,8 +21,14 @@
             <input autofocus type="text" name="user_year" placeholder="year" id="user_year">
             <input type="text" name="user_month" placeholder="month" id="user_month">
             <input type="text" name="user_day" placeholder="day" id="user_day">
-            <button onclick="window.location.href='./result.html'" type="button" id="bday_btn">나의 꽃과 꽃말 만나기</button>
+            <button type="button" id="bday_btn">나의 꽃과 꽃말 만나기</button>
+<!--             <button onclick="window.location.href='./result.html'" type="button" id="bday_btn">나의 꽃과 꽃말 만나기</button> -->
         </form>
+        <p class="error_msg1 error_msg">년도를 입력해주세요.</p>
+        <p class="error_msg2 error_msg">태어난 달을 입력해주세요.</p>
+        <p class="error_msg3 error_msg">태어난 날을 입력해주세요.</p>
+        <p class="error_msg4 error_msg">숫자로만 입력해주세요.</p>
+        <p class="error_msg5 error_msg">빈칸을 작성해주세요.</p>
 <!--         <ol id="when">
             <li class="year_btn">year</li>
             <li class="month_btn">month</li>

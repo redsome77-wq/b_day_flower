@@ -45,3 +45,9 @@ body {background-color: black;}
     margin: 42px auto;
 }
 #wrap #bday_frm #bday_btn:hover {background-color: tomato;}
+#wrap .error_msg {
+    font-size: 0.75rem; color: tomato;
+    font-family: '맑은 고딕', san-serif;
+    line-height: 2.0; font-weight: 600;
+    display: none; /* 초기 숨기기 */
+}
